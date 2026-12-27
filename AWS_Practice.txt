@@ -1,0 +1,1 @@
+Amazon S3 stores objects in buckets. Each object is identified within its bucket by a key. A team serving static images can store the images as S3 objects. In contrast Amazon EBS provides block volumes that an EC2 instance can use as a disk. Amazon EC2 provides virtual servers. AWS Lambda runs functions in response to events.

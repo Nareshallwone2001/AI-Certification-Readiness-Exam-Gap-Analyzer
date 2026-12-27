@@ -1,0 +1,6 @@
+.venv/
+*.db*
+vectors/
+__pycache__/
+node_modules/
+*.tmp
